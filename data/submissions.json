@@ -1,5 +1,30 @@
 [
   {
+    "_id": "6b1303e2fe3db9739271918b",
+    "userId": "6a5795428ed29f665d55433e",
+    "month": "2027-01",
+    "expression": "Rolling with the punches",
+    "__v": 0,
+    "definition": "to adjust to things as they happen",
+    "example": "",
+    "link": "https://www.youtube.com/watch?v=dY8-H6ahnXw",
+    "submittedAt": "2026-12-04T18:18:10.091Z",
+    "userComment": "",
+    "username": "Rodri"
+  },
+  {
+    "_id": "6b0f4b6aec85e8ceaa177cc2",
+    "userId": "6a5c03d70759e204171030c3",
+    "username": "Alanheck22",
+    "month": "2026-12",
+    "expression": "",
+    "definition": "",
+    "example": "",
+    "link": "",
+    "userComment": "",
+    "__v": 0
+  },
+  {
     "_id": "6b00ce4a6f8875db23d82b44",
     "expression": "Third time's the charm",
     "userId": "6a5795428ed29f665d55433e",
@@ -24,6 +49,18 @@
     "submittedAt": "2026-11-10T18:40:15.195Z",
     "userComment": "Meaning \"consider me surprised\"\n• Literal / Sincere: It can be used to express a genuine reaction of surprise, curiosity, or amazement to unexpected news.\n• Ironic / Sarcastic (Most Common): It is frequently used deadpan to mean the exact opposite—that you are not surprised at all.",
     "username": "Rodri"
+  },
+  {
+    "_id": "6b0f4b6aec85e8ceaa177cc5",
+    "userId": "6a5ff554f3faaaf8ee3ba727",
+    "username": "bel",
+    "month": "2026-12",
+    "expression": "",
+    "definition": "",
+    "example": "",
+    "link": "",
+    "userComment": "",
+    "__v": 0
   },
   {
     "_id": "6ae9f3133d579ea2e6dcede8",
@@ -78,19 +115,6 @@
     "submittedAt": "2026-10-09T15:27:06.752Z"
   },
   {
-    "_id": "6ab32af251bd964b2f52db67",
-    "expression": "to take a leak",
-    "month": "2026-10",
-    "userId": "6a5795428ed29f665d55433e",
-    "__v": 0,
-    "definition": "to pass liquid from the body : to urinate",
-    "example": "",
-    "link": "https://www.youtube.com/shorts/01SyJbdUQ1s",
-    "submittedAt": "2026-09-23T01:27:14.538Z",
-    "userComment": "",
-    "username": "Rodri"
-  },
-  {
     "_id": "6aa728dd51bd964b2f4c2f73",
     "expression": "Fool me once, shame on you. Fool me twice, shame on me",
     "month": "2026-10",
@@ -101,6 +125,19 @@
     "link": "https://www.youtube.com/watch?v=qYA2goBuuCQ",
     "submittedAt": "2026-09-13T22:52:12.458Z",
     "userComment": "I think Michael needs to learn the expression better\n\nThe first time someone tricks or betrays you, they are the ones who should feel guilty because they broke your trust.\nIf you allow that same person to trick you again in the exact same way, you share the blame for not learning from the first experience and failing to protect yourself.",
+    "username": "Rodri"
+  },
+  {
+    "_id": "6ab32af251bd964b2f52db67",
+    "expression": "to take a leak",
+    "month": "2026-10",
+    "userId": "6a5795428ed29f665d55433e",
+    "__v": 0,
+    "definition": "to pass liquid from the body : to urinate",
+    "example": "",
+    "link": "https://www.youtube.com/shorts/01SyJbdUQ1s",
+    "submittedAt": "2026-09-23T01:27:14.538Z",
+    "userComment": "",
     "username": "Rodri"
   },
   {
